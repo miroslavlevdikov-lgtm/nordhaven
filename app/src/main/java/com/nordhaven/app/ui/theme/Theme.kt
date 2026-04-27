@@ -7,26 +7,36 @@ import androidx.compose.runtime.Composable
 private val LightColorScheme = lightColorScheme(
     primary = NRDHPrimary,
     onPrimary = NRDHOnPrimary,
-    secondary = NRDHAccent,
-    onSecondary = NRDHOnPrimary,
-    tertiary = NRDHAccent,
+    primaryContainer = NRDHPrimaryContainer,
+    onPrimaryContainer = NRDHOnPrimaryContainer,
+    secondary = NRDHSecondary,
+    onSecondary = NRDHOnSecondary,
+    secondaryContainer = NRDHSecondaryContainer,
+    onSecondaryContainer = NRDHOnSecondaryContainer,
+    tertiary = NRDHTertiary,
+    onTertiary = NRDHOnTertiary,
+    tertiaryContainer = NRDHTertiaryContainer,
+    onTertiaryContainer = NRDHOnTertiaryContainer,
     background = NRDHBackground,
-    onBackground = NRDHOnSurface,
+    onBackground = NRDHOnBackground,
     surface = NRDHSurface,
     onSurface = NRDHOnSurface,
-    onSurfaceVariant = NRDHMuted,
-    outline = NRDHBorder,
-    surfaceVariant = NRDHBackground,
+    surfaceVariant = NRDHSurfaceVariant,
+    onSurfaceVariant = NRDHOnSurfaceVariant,
+    error = NRDHError,
+    onError = NRDHOnError,
+    errorContainer = NRDHErrorContainer,
+    onErrorContainer = NRDHOnErrorContainer,
+    outline = NRDHOutline,
+    outlineVariant = NRDHOutlineVariant,
 )
 
 @Composable
 fun ProductAppNRDHTheme(
     content: @Composable () -> Unit
 ) {
-    val colorScheme = LightColorScheme
-
     MaterialTheme(
-        colorScheme = colorScheme,
+        colorScheme = LightColorScheme,
         typography = Typography,
         content = content
     )

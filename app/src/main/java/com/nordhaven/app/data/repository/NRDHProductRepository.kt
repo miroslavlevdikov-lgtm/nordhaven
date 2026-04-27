@@ -9,99 +9,99 @@ class NRDHProductRepository {
     private val products: List<Product> = listOf(
         Product(
             id = 1,
-            title = "Nordic Oak Dining Table",
-            description = "Solid oak dining table with a minimalist Scandinavian design. Seats up to 6 people comfortably. Features a natural oil finish that enhances the wood grain while providing lasting protection.",
+            title = "Fjord Open Shelving Unit",
+            description = "Wall-mounted walnut veneer shelf with three open tiers and brushed brass bracket hardware. 120 cm wide, 90 cm tall. Includes cable management cutouts and all wall fixings. Suits both modern and traditional interiors.",
             category = ProductCategory.FURNITURE,
-            price = 649.99,
-            imageUrl = "https://i.pinimg.com/originals/4d/95/d0/4d95d03a7e6ea2d1de20d727b03c155f.jpg"
+            price = 485.00,
+            imageUrl = "https://images.pexels.com/photos/1090638/pexels-photo-1090638.jpeg"
         ),
         Product(
             id = 2,
-            title = "Linen Cloud Sofa",
-            description = "Contemporary three-seater sofa upholstered in premium linen. Removable cushion covers for easy washing. Solid beech wood legs with a light walnut finish.",
+            title = "Haven Lounge Chair",
+            description = "Deep-seated armchair with solid ash frame and removable boucle cushions. Dimensions: 76×82×80 cm. Cushion covers are machine-washable. Tapered legs in a light natural oil finish. Delivered fully assembled.",
             category = ProductCategory.FURNITURE,
-            price = 1199.00,
-            imageUrl = "https://cdn.shopify.com/s/files/1/0567/7655/6709/products/8838.jpg"
+            price = 895.00,
+            imageUrl = "https://images.pexels.com/photos/1648776/pexels-photo-1648776.jpeg"
         ),
         Product(
             id = 3,
-            title = "Ceramic Pour-Over Coffee Set",
-            description = "Handcrafted ceramic pour-over coffee dripper with matching server and two cups. Matte white glaze with subtle texture. Includes stainless steel filter. Dishwasher safe.",
+            title = "Cast Iron Casserole 24cm",
+            description = "Enamelled cast iron casserole with a tight-fitting lid that seals in moisture and flavour. Oven-safe to 260°C. Compatible with all hob types including induction. 4.5 litre capacity. Retains heat for up to 45 minutes after cooking.",
             category = ProductCategory.KITCHEN,
-            price = 89.95,
-            imageUrl = "https://img.alicdn.com/imgextra/i2/6000000000862/O1CN01BLFyXC1IEq6UCeJgI_!!6000000000862-0-tbvideo.jpg"
+            price = 189.00,
+            imageUrl = "https://images.pexels.com/photos/6996094/pexels-photo-6996094.jpeg"
         ),
         Product(
             id = 4,
-            title = "Marble & Acacia Cheese Board",
-            description = "Elegant serving board featuring a polished marble slab inset into a solid acacia wood frame. Includes four stainless steel cheese knives. Perfect for entertaining.",
+            title = "Copper Kitchen Tool Set",
+            description = "Six-piece copper-plated kitchen tool set: ladle, spatula, slotted spoon, tongs, whisk, and pasta fork. Heat-resistant stainless steel core. Hanging loop on each piece. Presented in a kraft gift box.",
             category = ProductCategory.KITCHEN,
-            price = 74.50,
-            imageUrl = "https://s.alicdn.com/@sc04/kf/H492c20f5225a4d66930707b7d9fa0d8bs.jpg_720x720q50.jpg"
+            price = 129.00,
+            imageUrl = "https://images.pexels.com/photos/4226806/pexels-photo-4226806.jpeg"
         ),
         Product(
             id = 5,
-            title = "Organic Cotton Duvet Set",
-            description = "GOTS-certified organic cotton duvet cover and two pillowcases in a 400-thread-count sateen weave. Pearlescent ivory finish. Button closure with interior ties. Machine washable.",
+            title = "Storm Linen Duvet Set",
+            description = "100% stonewashed linen duvet cover and two shams in a muted storm blue. Duvet size 200×220 cm. Button fastening with interior corner ties to keep the insert in place. Gets noticeably softer with every wash.",
             category = ProductCategory.BEDDING,
-            price = 189.00,
-            imageUrl = "https://usmall.ru/image/831/69/57/4e745e693baa18975447c8b67c89c189.jpeg"
+            price = 225.00,
+            imageUrl = "https://images.pexels.com/photos/1669754/pexels-photo-1669754.jpeg"
         ),
         Product(
             id = 6,
-            title = "Knitted Wool Throw",
-            description = "Chunky hand-knit throw blanket in merino wool blend. Generously sized at 130×170 cm. Available in natural oatmeal. Adds warmth and texture to any sofa or bed.",
+            title = "Alpine Goose Down Pillow",
+            description = "Premium goose down pillow with a 500-thread-count Egyptian cotton cover. Medium-firm support ideal for side and back sleepers. Hypoallergenic-treated fill. 50×75 cm. Supplied in a cloth storage bag.",
             category = ProductCategory.BEDDING,
-            price = 129.99,
-            imageUrl = "https://i.pinimg.com/originals/94/05/93/9405934bc59d5e4761478b04582b5c76.jpg"
+            price = 145.00,
+            imageUrl = "https://images.pexels.com/photos/6284236/pexels-photo-6284236.jpeg"
         ),
         Product(
             id = 7,
-            title = "Brass Pendant Light",
-            description = "Adjustable pendant light in brushed brass with a frosted glass globe shade. E27 fitting, compatible with dimmable LED bulbs. Cord length adjustable up to 2 metres.",
+            title = "Rattan Arc Floor Lamp",
+            description = "Natural rattan arc lamp with an adjustable arm reaching up to 1.8 m. Hemp drum shade diffuses a warm amber glow. E27 fitting for standard LED bulbs. Integrated foot dimmer switch included. Woven base for stability.",
             category = ProductCategory.LIGHTING,
-            price = 215.00,
-            imageUrl = "https://www.ninelighting.com/media/product/82/image/2023/08/21/26d7d5bf79a879362f7b94f4ba477dec.jpg"
+            price = 275.00,
+            imageUrl = "https://images.pexels.com/photos/1148955/pexels-photo-1148955.jpeg"
         ),
         Product(
             id = 8,
-            title = "Concrete Table Lamp",
-            description = "Industrial-style table lamp with a handcast concrete base and linen drum shade. USB charging port integrated into the base. Height 45 cm. Ideal for bedside or desk use.",
+            title = "Matte Black Wall Sconce",
+            description = "Adjustable single-arm wall lamp with a plug-in fabric cord in matching matte black. Directional frosted glass shade for glare-free reading light. No hardwiring required — simply plug in and position. Perfect for bedroom or study.",
             category = ProductCategory.LIGHTING,
-            price = 149.00,
-            imageUrl = "https://www.ppspp.com/media/product/34/image/2023/04/15/58c332a7053afa4b1c286b1b9a09249a.jpg"
+            price = 119.00,
+            imageUrl = "https://images.pexels.com/photos/1560932/pexels-photo-1560932.jpeg"
         ),
         Product(
             id = 9,
-            title = "Smart Air Purifier Pro",
-            description = "HEPA H13 air purifier covering up to 50 m². Four-stage filtration removes 99.97% of particles including dust, pollen and pet dander. Whisper-quiet sleep mode at 25 dB. App-controlled.",
+            title = "Precision Gooseneck Kettle",
+            description = "Brushed stainless steel gooseneck kettle with a precision pour spout for pour-over coffee and loose-leaf tea. Variable temperature control from 60–100°C. 60-minute keep-warm function. 1.2 litre capacity. BPA-free.",
             category = ProductCategory.APPLIANCES,
-            price = 349.00,
-            imageUrl = "https://tesztplussz.hu/wp-content/uploads/2024/10/purifier-38.jpg"
+            price = 89.00,
+            imageUrl = "https://images.pexels.com/photos/6243571/pexels-photo-6243571.jpeg"
         ),
         Product(
             id = 10,
-            title = "Stoneware Vase Set",
-            description = "Set of three hand-thrown stoneware vases in graduating heights (15, 22, 30 cm). Textured matte exterior with a glossy interior glaze in warm sand tones. Watertight, food safe.",
-            category = ProductCategory.DECOR,
-            price = 69.00,
-            imageUrl = "https://www.bellarose.cz/files/zbozi/44119.jpg"
+            title = "Cordless Hand Vacuum",
+            description = "Lightweight cordless handheld vacuum with HEPA filtration and a 25-minute runtime on a full charge. Converts to a crevice tool for awkward spaces. Ideal for upholstery, stairs, and car interiors. Full charge in 3 hours.",
+            category = ProductCategory.APPLIANCES,
+            price = 175.00,
+            imageUrl = "https://images.pexels.com/photos/5591587/pexels-photo-5591587.jpeg"
         ),
         Product(
             id = 11,
-            title = "Woven Jute Area Rug",
-            description = "Handwoven natural jute rug, 160×230 cm. Herringbone pattern with a dual-tone natural and bleached finish. Non-slip latex backing included. Adds organic warmth to any room.",
+            title = "Dried Pampas Trio",
+            description = "Curated set of three dried pampas plumes in natural cream, blush, and bleached white. Each stem stands 80–100 cm tall. No water needed — lasts for years indoors. Packaged in a reusable linen sleeve.",
             category = ProductCategory.DECOR,
-            price = 245.00,
-            imageUrl = "https://cdn.laredoute.com/products/5/0/f/50f6577dd789ec4f847ce0de53f2e49c.jpg"
+            price = 55.00,
+            imageUrl = "https://images.pexels.com/photos/6045028/pexels-photo-6045028.jpeg"
         ),
         Product(
             id = 12,
-            title = "Induction Hob 60cm",
-            description = "Four-zone induction hob with boost function and 17 power levels per zone. Child safety lock and automatic pan detection. Residual heat indicators. Easy-clean black ceramic glass surface.",
-            category = ProductCategory.APPLIANCES,
-            price = 529.00,
-            imageUrl = "https://media.signatureappliances.com.au/b/c/8/c/bc8cdf2f90856e37b7e8354dfaa8f4ef9c91635f_Asko_HID654GC_Cooktop_Hero_1.jpg"
+            title = "Handcrafted Teak Tray",
+            description = "Solid teak serving and display tray with carved cut-out handles. 40×25 cm. Finished with food-safe teak oil that deepens the grain. Ideal for coffee table styling, breakfast in bed, or as an organiser on a console.",
+            category = ProductCategory.DECOR,
+            price = 79.00,
+            imageUrl = "https://images.pexels.com/photos/6044201/pexels-photo-6044201.jpeg"
         ),
     )
 
